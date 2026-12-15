@@ -6,10 +6,10 @@
 # (the KOReader emulator on a PC).
 set -e
 
-VERSION=v2.1.7
+VERSION=v2.2.0
 # SHA-256 of the release archives (from the release's sha256sum.txt.asc).
-SHA_arm=d8b59029e25992bc0d280fccc5626e5dca743b285fca1a36db1148fcf871b639
-SHA_amd64=2edc416e7ed136b7c858ed5f3f02a3b8316589605e54c380228ceea7acbf0142
+SHA_arm=0a847131e3e4f7667c4b4850c92efd89956252173e6b10a8c214cd1fbf5a02aa
+SHA_amd64=7482a95771c7ac7adf1b59dd1c471ca11ab54387c35557a209d09a7b363dcda4
 
 dest=${1:-$(cd "$(dirname "$0")/.." && pwd)}
 arch=${2:-arm}
